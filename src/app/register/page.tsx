@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function RegisterPage() {
   return (
-    <main className="register-page" id="main">
+    <main className="register-page card" id="main">
       <div className="register-intro">
         <p className="eyebrow">HACKVISTA 1.0 / 22–23 JANUARY 2027</p>
         <h1>Build your<br /><em>next idea.</em></h1>

@@ -7,15 +7,16 @@ export const metadata: Metadata = {
 
 export default function RegistrationConfirmationPage() {
   return (
-    <main className="confirmation-page" id="main">
+    <main className="confirmation-page card" id="main">
       <p className="eyebrow">REGISTRATION / PREVIEW</p>
       <h1>This is a<br /><em>demo state.</em></h1>
       <p>
-        No registration was submitted or saved. Connect the registration form
-        to a secure backend before using this page with real participants.
+        This is a local preview only. Registration responses are handled by the
+        external Google Form and do not appear on this page.
       </p>
-      <Link className="button button-dark" href="/register">
-        Return to registration <span aria-hidden="true">↗</span>
+      <Link className="button btn btn-primary" href="/register">
+        <span className="btn-text">Return to registration</span>
+        <span aria-hidden="true">↗</span>
       </Link>
     </main>
   );

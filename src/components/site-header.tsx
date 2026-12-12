@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const links = [
@@ -13,7 +14,16 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <Link aria-label="HackVista 1.0 home" className="wordmark" href="/">
-          HACKVISTA <span>1.0</span>
+          <Image
+            alt=""
+            aria-hidden="true"
+            className="wordmark-icon"
+            height={24}
+            src="/vendor/windows-95-ui-kit/img/favicon-32x32.png"
+            width={24}
+          />
+          <span className="wordmark-name">HACKVISTA</span>
+          <span className="wordmark-version">1.0</span>
         </Link>
         <nav aria-label="Main navigation" className="desktop-nav">
           {links.map((link) => (
@@ -22,8 +32,9 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <Link className="button button-dark header-cta" href="/register">
-          Register <span aria-hidden="true">↗</span>
+        <Link className="button btn btn-primary header-cta" href="/register">
+          <span className="btn-text">Register</span>
+          <span aria-hidden="true">↗</span>
         </Link>
         <details className="mobile-menu">
           <summary aria-label="Open navigation menu">Menu <span>+</span></summary>

@@ -1,21 +1,7 @@
 import type { Metadata } from "next";
-import { Nabla, Syne_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
-
-const nabla = Nabla({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-nabla",
-  display: "swap",
-});
-const syneMono = Syne_Mono({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-syne-mono",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: {
@@ -24,6 +10,12 @@ export const metadata: Metadata = {
   },
   description:
     "HackVista 1.0: a free 24-hour national inter-college hackathon on 22–23 January 2027 at SRMIST Delhi-NCR Campus, Ghaziabad.",
+  icons: {
+    icon: [
+      "/vendor/windows-95-ui-kit/img/favicon.ico",
+      "/vendor/windows-95-ui-kit/img/favicon-32x32.png",
+    ],
+  },
 };
 
 export default function RootLayout({
@@ -33,7 +25,7 @@ export default function RootLayout({
 }>) {
   return (
     <html data-scroll-behavior="smooth" lang="en">
-      <body className={`${nabla.variable} ${syneMono.variable}`}>
+      <body>
         <a className="skip-link" href="#main">
           Skip to content
         </a>

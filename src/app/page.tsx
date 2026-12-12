@@ -27,7 +27,11 @@ const tiers = [
 export default function Home() {
   return (
     <main id="main">
-      <section className="hero">
+      <section className="hero card" aria-label="HackVista event desktop">
+        <div className="hero-titlebar card-header card-tertiary">
+          <span>HackVista 1.0 — Event Center</span>
+          <span aria-hidden="true" className="window-controls">_ □ ×</span>
+        </div>
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-inner">
           <div className="hero-copy">
@@ -46,8 +50,9 @@ export default function Home() {
               designers, and innovators to build solutions to real-world challenges.
             </p>
             <div className="hero-actions">
-              <Link className="button button-orange" href="/register">
-                Registration info <span aria-hidden="true">↗</span>
+              <Link className="button btn btn-primary" href="/register">
+                <span className="btn-text">Registration info</span>
+                <span aria-hidden="true">↗</span>
               </Link>
               <Link className="text-link text-link-light" href="/about">
                 Meet HackVista <span aria-hidden="true">→</span>
@@ -149,7 +154,7 @@ export default function Home() {
           </div>
           <div className="track-grid">
             {tracks.map((track) => (
-              <article className="track-card" key={track.index}>
+              <article className="track-card card" key={track.index}>
                 <span className="track-number">{track.index} / {track.code}</span>
                 <div>
                   <h3>{track.name}</h3>
@@ -192,8 +197,9 @@ export default function Home() {
           <h2>Build it.<br /><span>Show us.</span></h2>
           <div className="prize-band-bottom">
             <p>Winner. Runner-up. Best Beginner Team. Prize values are still to be announced.</p>
-            <Link className="button button-outline-light" href="/prizes">
-              Prize details <span aria-hidden="true">↗</span>
+            <Link className="button btn btn-primary" href="/prizes">
+              <span className="btn-text">Prize details</span>
+              <span aria-hidden="true">↗</span>
             </Link>
           </div>
           <span className="prize-stamp" aria-hidden="true">GOODIES<br />CERTIFICATES<br />SWAG</span>
@@ -213,7 +219,7 @@ export default function Home() {
         </div>
         <div className="sponsor-tiers">
           {tiers.map((tier) => (
-            <div className="sponsor-tier" key={tier.name}>
+            <div className="sponsor-tier card" key={tier.name}>
               <span>{tier.name}</span>
               <strong>{tier.value}</strong>
             </div>
@@ -231,8 +237,9 @@ export default function Home() {
         </div>
         <div className="final-cta-aside">
           <p>Undergraduate B.Tech students in years 1–3 are eligible. Teams of 2–4; registration is free.</p>
-          <Link className="button button-dark" href="/register">
-            Registration information <span aria-hidden="true">↗</span>
+          <Link className="button btn btn-primary" href="/register">
+            <span className="btn-text">Registration information</span>
+            <span aria-hidden="true">↗</span>
           </Link>
           <span className="content-note">TEMPORARY GOOGLE FORM · CHECK DETAILS BEFORE SUBMITTING</span>
         </div>

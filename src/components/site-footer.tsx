@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function SiteFooter() {
@@ -6,7 +7,16 @@ export function SiteFooter() {
       <div className="footer-main">
         <div>
           <Link aria-label="HackVista 1.0 home" className="wordmark footer-mark" href="/">
-            HACKVISTA <span>1.0</span>
+            <Image
+              alt=""
+              aria-hidden="true"
+              className="wordmark-icon"
+              height={24}
+              src="/vendor/windows-95-ui-kit/img/favicon-32x32.png"
+              width={24}
+            />
+            <span className="wordmark-name">HACKVISTA</span>
+            <span className="wordmark-version">1.0</span>
           </Link>
           <p>Organised by Geek Room · SRMIST Delhi-NCR</p>
           <p>Ghaziabad, Uttar Pradesh · 22–23 January 2027</p>
@@ -26,6 +36,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="footer-bottom">
+        <span className="taskbar-start">🪟 Start</span>
         <span>HACKVISTA 1.0 · 22–23 JANUARY 2027</span>
         <span>GEEK ROOM SRMIST</span>
       </div>

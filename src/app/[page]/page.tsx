@@ -41,7 +41,7 @@ async function InfoPageContent({
   if (!data) notFound();
 
   return (
-    <main className="info-page" id="main">
+    <main className="info-page card" id="main">
       <div className="info-heading">
         <p className="eyebrow">{data.eyebrow}</p>
         <h1>{data.title}</h1>
