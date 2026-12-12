@@ -71,8 +71,6 @@ export default function Home() {
             </div>
             <div className="art-sun" />
             <div className="art-block" />
-            <div className="art-line art-line-one" />
-            <div className="art-line art-line-two" />
             <span className="art-number">24</span>
             <span className="art-caption">ONE ROOM. A HUNDRED DIRECTIONS.</span>
           </div>
