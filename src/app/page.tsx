@@ -18,10 +18,10 @@ const schedule = [
 ];
 
 const tiers = [
-  { name: "TITLE SPONSOR", value: "1.5L" },
-  { name: "POWERED BY", value: "0.85L" },
-  { name: "PLATINUM", value: "0.5L" },
-  { name: "GOLD", value: "0.35L" },
+  { name: "TITLE SPONSOR", value: "To Be Announced" },
+  { name: "POWERED BY", value: "To Be Announced" },
+  { name: "PLATINUM", value: "To Be Announced" },
+  { name: "GOLD", value: "To Be Announced" },
 ];
 
 export default function Home() {
