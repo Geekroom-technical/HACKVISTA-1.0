@@ -98,16 +98,15 @@ export const infoPages: Record<string, InfoPageData> = {
     eyebrow: "SPONSORSHIP · HACKVISTA 1.0",
     title: "Put your brand in the room where ideas get built.",
     intro:
-      "The following sponsor levels and figures are listed in the sponsor deck. The deck also says partnership packages and benefits will be finalized soon; confirm these figures before treating them as final offers.",
+      "Sponsor tiers and contribution amounts are to be announced by the organizers. Package benefits, including tier-by-tier allocation, are also subject to confirmation.",
     sections: [
       {
-        title: "Sponsor levels · figures from the deck",
+        title: "Sponsor levels · details to be announced",
         body: [
-          "Title Sponsor — To Be Announced",
-          "Powered By — To Be Announced",
-          "Platinum — To Be Announced",
-          "Gold — To Be Announced",
-          "The deck does not specify the currency for these package figures. Confirm currency and final pricing before publication.",
+          "Title Sponsor — To be announced",
+          "Powered By — To be announced",
+          "Platinum — To be announced",
+          "Gold — To be announced",
         ],
       },
       {
