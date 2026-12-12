@@ -239,7 +239,7 @@ export default function Home() {
             <span className="btn-text">Registration information</span>
             <span aria-hidden="true">↗</span>
           </Link>
-          <span className="content-note">TEMPORARY GOOGLE FORM · CHECK DETAILS BEFORE SUBMITTING</span>
+          <span className="content-note">CHECK DETAILS BEFORE SUBMITTING</span>
         </div>
       </section>
     </main>

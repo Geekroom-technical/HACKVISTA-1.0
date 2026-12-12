@@ -5,15 +5,14 @@ export function RegistrationLink() {
   return (
     <section aria-labelledby="registration-link-title" className="registration-card card">
       <div className="card-header card-tertiary">
-        <span>HackVista registration — Google Forms</span>
+        <span>HackVista registration</span>
         <span aria-hidden="true" className="window-controls">_ □ ×</span>
       </div>
       <div className="card-body registration-card-body">
-        <p className="eyebrow">EXTERNAL REGISTRATION / TEMPORARY FORM</p>
+        <p className="eyebrow">EXTERNAL REGISTRATION</p>
         <h2 id="registration-link-title">Continue to GeekSpaces.</h2>
         <p>
-          Registration is free. Use the current external form, and confirm it is
-          for HackVista 1.0 before entering your details.
+          Registration is free. Use the current external form.
         </p>
         <a
           aria-label="Open the HackVista registration form in Google Forms in a new tab"
