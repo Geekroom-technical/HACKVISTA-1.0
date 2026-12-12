@@ -103,10 +103,10 @@ export const infoPages: Record<string, InfoPageData> = {
       {
         title: "Sponsor levels · figures from the deck",
         body: [
-          "Title Sponsor — 1.5L",
-          "Powered By — 0.85L",
-          "Platinum — 0.5L",
-          "Gold — 0.35L",
+          "Title Sponsor — To Be Announced",
+          "Powered By — To Be Announced",
+          "Platinum — To Be Announced",
+          "Gold — To Be Announced",
           "The deck does not specify the currency for these package figures. Confirm currency and final pricing before publication.",
         ],
       },
