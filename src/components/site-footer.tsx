@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -36,7 +38,13 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span className="taskbar-start">🪟 Start</span>
+        <button
+          className="taskbar-start"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          aria-label="Go to top"
+        >
+          Start
+        </button>
         <span>HACKVISTA 1.0 · 22–23 JANUARY 2027</span>
         <span>GEEK ROOM SRMIST</span>
       </div>
