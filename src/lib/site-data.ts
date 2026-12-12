@@ -135,7 +135,7 @@ export const infoPages: Record<string, InfoPageData> = {
     eyebrow: "PARTICIPANT INFORMATION",
     title: "The essentials, at a glance.",
     intro:
-      "HackVista 1.0 takes place on 22–23 January 2027. Registration is free; the live registration URL and prize amounts have not yet been provided.",
+      "HackVista 1.0 takes place on 22–23 January 2027. Registration is free through the temporary Google Form linked on the Register page; prize amounts are still to be announced.",
     sections: [
       {
         title: "When and where is HackVista?",
@@ -170,7 +170,7 @@ export const infoPages: Record<string, InfoPageData> = {
       {
         title: "How do I register?",
         body: [
-          "The deck references a QR code and registration link but does not include a usable URL in the provided document. Contact Geek Room SRMIST for the live registration link.",
+          "Use the temporary Google Form linked on the Register page. It currently displays placeholder content, so confirm it has been finalized for HackVista 1.0 before submitting personal details.",
         ],
       },
     ],
@@ -257,7 +257,7 @@ export const infoPages: Record<string, InfoPageData> = {
     eyebrow: "YOUR INFORMATION",
     title: "Registration privacy details are still needed.",
     intro:
-      "The sponsor deck does not describe data collection or privacy practices. This prototype does not transmit or store form submissions.",
+      "This website does not collect registration submissions. The temporary link opens Google Forms, which handles responses outside this site under its own policies. An organizer-approved notice describing data use, access, and retention is still needed.",
     sections: [
       {
         title: "Before registration goes live",

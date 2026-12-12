@@ -54,7 +54,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="hero-demo-note">
-              REGISTRATION IS FREE · LIVE SIGN-UP LINK TO BE ANNOUNCED
+              REGISTRATION IS FREE · TEMPORARY GOOGLE FORM
             </p>
           </div>
           <div className="hero-art" aria-label="HackVista event artwork">
@@ -234,7 +234,7 @@ export default function Home() {
           <Link className="button button-dark" href="/register">
             Registration information <span aria-hidden="true">↗</span>
           </Link>
-          <span className="content-note">LIVE REGISTRATION URL NOT INCLUDED IN THE DECK</span>
+          <span className="content-note">TEMPORARY GOOGLE FORM · CHECK DETAILS BEFORE SUBMITTING</span>
         </div>
       </section>
     </main>

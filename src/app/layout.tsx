@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Galada, Nabla, Syne_Mono } from "next/font/google";
+import { Nabla, Syne_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
@@ -8,12 +8,6 @@ const nabla = Nabla({
   subsets: ["latin"],
   weight: "400",
   variable: "--font-nabla",
-  display: "swap",
-});
-const galada = Galada({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-galada",
   display: "swap",
 });
 const syneMono = Syne_Mono({
@@ -38,8 +32,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${nabla.variable} ${galada.variable} ${syneMono.variable}`}>
+    <html data-scroll-behavior="smooth" lang="en">
+      <body className={`${nabla.variable} ${syneMono.variable}`}>
         <a className="skip-link" href="#main">
           Skip to content
         </a>

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { RegistrationForm } from "@/components/registration-form";
+import { RegistrationLink } from "@/components/registration-link";
 
 export const metadata: Metadata = {
   title: "Register",
-  description: "Free registration information for HackVista 1.0, 22–23 January 2027.",
+  description: "Free registration for HackVista 1.0, 22–23 January 2027.",
 };
 
 export default function RegisterPage() {
@@ -13,8 +13,9 @@ export default function RegisterPage() {
         <p className="eyebrow">HACKVISTA 1.0 / 22–23 JANUARY 2027</p>
         <h1>Build your<br /><em>next idea.</em></h1>
         <p>
-          The sponsor deck references a registration QR code but does not
-          provide a live registration URL. This is a form preview only.
+          Free registration is available through the temporary Google Form
+          below. Its questions are still being finalized; confirm it identifies
+          HackVista 1.0 before submitting personal details.
         </p>
         <div className="register-meta">
           <span>01 / 22–23 JANUARY 2027</span>
@@ -23,7 +24,7 @@ export default function RegisterPage() {
           <span>04 / TEAMS 2–4 · REGISTRATION FREE</span>
         </div>
       </div>
-      <RegistrationForm />
+      <RegistrationLink />
     </main>
   );
 }
