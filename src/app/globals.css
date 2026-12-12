@@ -496,9 +496,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 .sponsor-tier strong {
   color: var(--navy);
-  font-size: clamp(24px, 2.3vw, 28px);
-  font-variant-numeric: tabular-nums;
-  line-height: 1;
+  font-size: clamp(13px, 1.5vw, 18px);
+  line-height: 1.1;
+  white-space: nowrap;
 }
 
 .final-cta { display: grid; grid-template-columns: 1fr .65fr; gap: 8%; padding-top: 40px; padding-bottom: 42px; }
@@ -752,10 +752,10 @@ h1, h2, h3, h4, h5, h6 {
   .prize-band-bottom p { max-width: 230px; font-size: 14px; }
   .prize-stamp { top: 23%; right: 10px; width: 82px; height: 64px; font-size: 9px; }
   .sponsor-section { padding-top: 26px; padding-bottom: 28px; }
-  .sponsor-tiers { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .sponsor-tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .sponsor-tier.card { min-height: 92px; gap: 8px; padding: 12px; }
   .sponsor-tier span { font-size: 10px; }
-  .sponsor-tier strong { font-size: 20px; }
+  .sponsor-tier strong { font-size: clamp(12px, 3.8vw, 16px); }
   .final-cta { grid-template-columns: 1fr; gap: 20px; padding-top: 28px; padding-bottom: 28px; }
   .final-cta-aside { gap: 12px; }
   .final-cta-aside > p { font-size: 14px; }

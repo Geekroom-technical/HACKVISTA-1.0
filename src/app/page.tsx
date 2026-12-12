@@ -18,10 +18,10 @@ const schedule = [
 ];
 
 const tiers = [
-  { name: "TITLE SPONSOR", value: "To Be Announced" },
-  { name: "POWERED BY", value: "To Be Announced" },
-  { name: "PLATINUM", value: "To Be Announced" },
-  { name: "GOLD", value: "To Be Announced" },
+  { name: "TITLE SPONSOR", value: "To be announced" },
+  { name: "POWERED BY", value: "To be announced" },
+  { name: "PLATINUM", value: "To be announced" },
+  { name: "GOLD", value: "To be announced" },
 ];
 
 export default function Home() {
@@ -224,7 +224,7 @@ export default function Home() {
           ))}
         </div>
         <p className="content-note">
-          FIGURES AS WRITTEN IN THE DECK · CURRENCY & PACKAGE BENEFITS TO BE CONFIRMED
+          SPONSOR TIERS & CONTRIBUTION AMOUNTS · TO BE ANNOUNCED
         </p>
       </section>
 
